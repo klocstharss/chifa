@@ -1,0 +1,84 @@
+<section class="page page-usuarios">
+  <div class="top">
+    <h2>Gestión de Usuarios</h2>
+    <div class="actions">
+      <button id="btnNuevoUser" class="btn-primary">+ Nuevo Usuario</button>
+      <button id="btnIrProductosUser">Volver</button>
+    </div>
+  </div>
+
+  <div class="card" id="formCard" style="display: none;">
+    <h3 id="formTitle">Nuevo Usuario</h3>
+    <form id="formUsuario">
+      <input type="hidden" id="id_usuario" />
+      
+      <div class="form-group">
+        <label>DNI / Nro identidad *</label>
+        <input id="nro_identidad" type="text" placeholder="Ej: 12345678" required />
+      </div>
+
+      <div class="form-group">
+        <label>Nombre / Razón Social *</label>
+        <input id="razon_social" type="text" placeholder="Nombre completo" required />
+      </div>
+
+      <div class="form-group">
+        <label>Teléfono</label>
+        <input id="telefono" type="tel" placeholder="Ej: 987654321" />
+      </div>
+
+      <div class="form-group">
+        <label>Correo</label>
+        <input id="correo" type="email" placeholder="correo@ejemplo.com" />
+      </div>
+
+      <div class="form-group">
+        <label>Dirección</label>
+        <input id="direccion" type="text" placeholder="Dirección" />
+      </div>
+
+      <div class="form-group">
+        <label>Rol *</label>
+        <select id="rol" required>
+          <option value="">-- Seleccionar --</option>
+          <option value="1">Administrador</option>
+          <option value="2">Vendedor</option>
+          <option value="3">Cliente</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input id="password" type="password" placeholder="Si no coloca, será el DNI" />
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-save">Guardar</button>
+        <button type="button" id="btnCancelarUser" class="btn-cancel">Cancelar</button>
+      </div>
+
+      <p id="usuariosMsg" class="msg"></p>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>Lista de Usuarios</h3>
+    <div class="table-container">
+      <table id="tablaUsuarios" class="table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>DNI</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th>Rol</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <p id="usuariosTableMsg" class="msg"></p>
+  </div>
+</section>

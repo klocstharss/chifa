@@ -1,0 +1,116 @@
+<section class="page page-pedidos">
+  <div class="top">
+    <h2>Panel de Gestión de Pedidos</h2>
+    <div class="actions">
+      <button id="btnRefreshPedidos">Recargar</button>
+      <select id="filtroEstado">
+        <option value="">Todos los estados</option>
+        <option value="pendiente">Pendientes</option>
+        <option value="en_proceso">En proceso</option>
+        <option value="enviado">Enviado</option>
+        <option value="negado">Negado</option>
+      </select>
+    </div>
+  </div>
+  
+  <div class="estadisticas-pedidos">
+    <div class="stat-card">
+      <h3>Pendientes</h3>
+      <span id="countPendientes" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>En Proceso</h3>
+      <span id="countProceso" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>Enviados</h3>
+      <span id="countEnviados" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>Negados</h3>
+      <span id="countNegados" class="stat-number">0</span>
+    </div>
+  </div>
+  
+  <div class="card">
+    <div class="search-bar">
+      <input type="text" id="busquedaPedido" placeholder="Buscar por ID de pedido o nombre de cliente...">
+    </div>
+    <table id="tablaPedidos" class="fullwidth">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Fecha</th>
+          <th>Cliente</th>
+          <th>Items</th>
+          <th>Total</th>
+          <th>Estado</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div id="noPedidosMessage" class="no-results" style="display: none;">
+      No se encontraron pedidos con los criterios seleccionados.
+    </div>
+  </div>
+  
+  <!-- Modal para ver detalles del pedido -->
+  <div id="modalDetallePedido" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Detalles del Pedido</h3>
+        <span class="close">&times;</span>
+      </div>
+      <div class="modal-body">
+        <div class="pedido-info">
+          <div class="info-row">
+            <span class="label">ID Pedido:</span>
+            <span id="detalleId"></span>
+          </div>
+          <div class="info-row">
+            <span class="label">Fecha:</span>
+            <span id="detalleFecha"></span>
+          </div>
+          <div class="info-row">
+            <span class="label">Cliente:</span>
+            <span id="detalleCliente"></span>
+          </div>
+          <div class="info-row">
+            <span class="label">Estado:</span>
+            <select id="detalleEstado">
+              <option value="pendiente">Pendiente</option>
+              <option value="en_proceso">En proceso</option>
+              <option value="enviado">Enviado</option>
+              <option value="negado">Negado</option>
+            </select>
+          </div>
+        </div>
+        <h4>Productos del Pedido</h4>
+        <table id="tablaDetalleItems" class="fullwidth">
+          <thead>
+            <tr>
+              <th>Producto</th>
+              <th>Cantidad</th>
+              <th>Precio Unitario</th>
+              <th>Subtotal</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <div class="pedido-total">
+          <span class="label">Total:</span>
+          <span id="detalleTotal"></span>
+        </div>
+        <div class="notas-container">
+          <label for="notasPedido">Notas del pedido:</label>
+          <textarea id="notasPedido" rows="3" placeholder="Añadir notas sobre este pedido..."></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="btnGuardarCambios">Guardar Cambios</button>
+        <button id="btnCancelarModal">Cancelar</button>
+      </div>
+    </div>
+  </div>
+</section>

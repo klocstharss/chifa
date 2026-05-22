@@ -1,0 +1,32 @@
+<section class="page page-categorias">
+  <div class="top">
+    <h2>Categorías</h2>
+    <div class="actions">
+      <button id="btnIrProductosCat">Ir a productos</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <form id="formCategoria">
+      <input type="hidden" id="id_categoria" />
+      <label>Nombre de la categoría</label>
+      <input id="nombre_categoria" />
+      <button type="submit">Guardar</button>
+      <button type="button" id="btnCancelarCat">Cancelar</button>
+    </form>
+  </div>
+
+  <div class="card">
+    <h3>Lista de categorías</h3>
+    <table id="tablaCategorias">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="categoriasMsg" class="msg"></p>
+  </div>
+</section>

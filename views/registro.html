@@ -1,0 +1,44 @@
+<section class="page page-registro">
+  <div class="top" style="margin-bottom: 20px;">
+    <h2>Crear Nueva Cuenta</h2>
+    <div class="actions">
+      <button id="btnIrLoginReg" class="btn-cancel">Volver a Login</button>
+    </div>
+  </div>
+
+  <div class="card" style="max-width: 500px; margin: 0 auto;">
+    <h3 style="color: var(--dark-text); margin: 0 0 20px 0; border-bottom: 2px solid var(--accent-color); padding-bottom: 10px;">Registro de Cliente</h3>
+    
+    <form id="formRegistro">
+      <div class="form-group">
+        <label>DNI / Nro identidad *</label>
+        <input id="regDNI" type="text" placeholder="Ej: 12345678" required />
+      </div>
+
+      <div class="form-group">
+        <label>Nombre completo *</label>
+        <input id="regNombre" type="text" placeholder="Tu nombre" required />
+      </div>
+
+      <div class="form-group">
+        <label>Teléfono</label>
+        <input id="regTelefono" type="tel" placeholder="Ej: 987654321" />
+      </div>
+
+      <div class="form-group">
+        <label>Contraseña</label>
+        <input id="regPassword" type="password" placeholder="Si no colocas, será tu DNI" />
+      </div>
+
+      <div style="display: flex; gap: 8px; margin-top: 20px;">
+        <button type="submit" class="btn-save" style="flex: 1;">Crear Cuenta</button>
+      </div>
+
+      <p id="regMsg" class="msg"></p>
+    </form>
+
+    <p style="text-align: center; margin-top: 20px; color: #666; font-size: 14px;">
+      ¿Ya tienes cuenta? <a href="#/login" style="color: var(--accent-color); font-weight: 600; text-decoration: none;">Inicia sesión aquí</a>
+    </p>
+  </div>
+</section>

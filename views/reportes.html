@@ -1,0 +1,57 @@
+<section class="page page-reportes">
+  <div class="top">
+    <h2>Reportes de Ventas</h2>
+    <div class="actions">
+      <button id="btnIrVentas">Ir a ventas</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Filtros</h3>
+    <label>Fecha inicio</label>
+    <input type="date" id="fecha_inicio" />
+    <label>Fecha fin</label>
+    <input type="date" id="fecha_fin" />
+    <label>Tipo comprobante</label>
+    <select id="f_tipo">
+      <option value="">(Todos)</option>
+      <option value="boleta">Boleta</option>
+      <option value="factura">Factura</option>
+    </select>
+    <label>Método de pago</label>
+    <select id="f_metodo">
+      <option value="">(Todos)</option>
+      <option value="efectivo">Efectivo</option>
+      <option value="tarjeta">Tarjeta</option>
+      <option value="mixto">Mixto</option>
+      <option value="otro">Otro</option>
+    </select>
+
+    <label>Buscar</label>
+    <input id="q" placeholder="ID, cliente, producto..." />
+
+    <div style="margin-top: 8px">
+      <button id="btnFiltrar">Filtrar</button>
+      <button id="btnResetResults" type="button">Restablecer</button>
+      <button id="btnExportPDFRep">Exportar PDF</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Resultados</h3>
+    <div id="totalesPorMetodo"></div>
+    <table id="tablaReportes">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Fecha</th>
+          <th>Cliente</th>
+          <th>Tipo</th>
+          <th>Pagos</th>
+          <th>Total</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>

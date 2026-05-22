@@ -1,0 +1,120 @@
+<section class="page page-ventas">
+  <div class="top">
+    <h2>Ventas / Carrito</h2>
+    <div class="actions">
+      <button id="btnIrProductos">Ir a productos</button>
+      <button id="btnLogoutVenta">Cerrar sesión</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h3>Carrito temporal</h3>
+    <table id="tablaTemporales">
+      <thead>
+        <tr>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th>Cantidad</th>
+          <th>Subtotal</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="carritoTotal"></p>
+  </div>
+
+  <div class="card">
+    <h3>Datos del cliente</h3>
+    <form id="formCliente">
+      <label>Nombre</label>
+      <input id="nombre_cliente" />
+      <label>DNI</label>
+      <input id="dni_cliente" />
+      <label>Dirección</label>
+      <input id="direccion_cliente" />
+      <label>Tipo comprobante</label>
+      <select id="tipo_comprobante">
+        <option value="boleta">Boleta</option>
+        <option value="factura">Factura</option>
+      </select>
+    </form>
+
+    <hr />
+    <h4>Pagos / Checkout</h4>
+    <div id="paymentSection">
+      <label>Método</label>
+      <select id="paymentMethod">
+        <option value="yape">Yape</option>
+        <option value="plin">Plin</option>
+      </select>
+      <label>Monto</label>
+      <input id="paymentAmount" type="number" step="0.01" />
+      <label>Número de operación</label>
+      <input id="paymentOperacion" type="text" placeholder="Ej: 123456" />
+      <div
+        id="yapeQr"
+        style="
+          display: none;
+          margin-top: 8px;
+          border: 1px dashed #ccc;
+          padding: 8px;
+        "
+      >
+        <strong>Yape — Pagar con código QR</strong>
+        <p>
+          Escanee el código QR o envíe al número:
+          <strong id="yapeNumber">999999999</strong>
+          <button type="button" id="copyYape">Copiar</button>
+        </p>
+        <p><strong>Monto:</strong> <span id="yapeMonto">S/0.00</span></p>
+        <p>
+          <strong>Número de operación:</strong>
+          <span id="yapeOperacionDisplay">-</span>
+        </p>
+        <img
+          id="yapeQrImg"
+          src="assets/re.jpeg"
+          alt="QR Yape"
+          style="max-width: 200px; display: block; margin-top: 8px"
+        />
+        <p style="font-size: 0.9em; color: #555; margin-top: 8px">
+          Después de pagar, añade el número de operación en 'Número de
+          operación' y presiona 'Agregar pago'.
+        </p>
+      </div>
+      <label>Comprobante (imagen / PDF)</label>
+      <input id="paymentComprobante" type="file" accept="image/*,.pdf" />
+      <div id="comprobantePreview" style="margin-top: 8px"></div>
+      <button type="button" id="btnAddPayment">Agregar pago</button>
+
+      <table
+        id="paymentsTable"
+        style="margin-top: 8px; width: 100%; border-collapse: collapse"
+      >
+        <thead>
+          <tr>
+            <th>Método</th>
+            <th>Monto</th>
+            <th>Operación</th>
+            <th>Comprobante</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+      <p id="remainingToPay">Falta pagar: S/0.00</p>
+      <div style="margin-top: 8px">
+        <button type="button" id="btnConfirmPayment">Confirmar y pagar</button>
+        <button type="button" id="btnClearPayments">Limpiar pagos</button>
+      </div>
+    </div>
+
+    <p id="ventaMsg" class="msg"></p>
+  </div>
+
+  <div class="card">
+    <h3>Historial de ventas</h3>
+    <div id="ventasList"></div>
+  </div>
+</section>

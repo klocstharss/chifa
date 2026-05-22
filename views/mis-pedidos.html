@@ -1,0 +1,46 @@
+<section class="page page-mis-pedidos">
+  <div class="top">
+    <h2>Mis Pedidos</h2>
+  </div>
+
+  <div class="estadisticas-pedidos">
+    <div class="stat-card">
+      <h3>Pendientes</h3>
+      <span id="countPendientes" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>En Proceso</h3>
+      <span id="countProceso" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>Enviados</h3>
+      <span id="countEnviados" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>Negados</h3>
+      <span id="countNegados" class="stat-number">0</span>
+    </div>
+    <div class="stat-card">
+      <h3>Pagadas</h3>
+      <span id="countPagadas" class="stat-number">0</span>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="filtros-pedidos">
+      <select id="filtroEstado">
+        <option value="">Todos los estados</option>
+        <option value="pendiente">Pendientes</option>
+        <option value="en_proceso">En proceso</option>
+        <option value="enviado">Enviados</option>
+        <option value="negado">Negados</option>
+        <option value="pagado">Pagadas</option>
+      </select>
+      <button id="btnPedidosPendientes">Ver Pedidos Pendientes</button>
+    </div>
+    <div id="misPedidosList"></div>
+    <div id="noPedidosMessage" class="no-results" style="display: none">
+      No se encontraron pedidos con los criterios seleccionados.
+    </div>
+  </div>
+</section>

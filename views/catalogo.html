@@ -1,0 +1,22 @@
+<section class="page page-catalogo">
+  <div class="top">
+    <h2>Catálogo</h2>
+    <div class="actions"></div>
+  </div>
+
+  <div class="card">
+    <div
+      style="display: flex; gap: 8px; align-items: center; margin-bottom: 8px"
+    >
+      <input id="qCatalog" placeholder="Buscar..." />
+      <select id="sortCatalog">
+        <option value="nombre">Ordenar: Nombre</option>
+        <option value="precio_asc">Precio ↑</option>
+        <option value="precio_desc">Precio ↓</option>
+      </select>
+      <button id="btnBuscarCatalog">Buscar</button>
+    </div>
+
+    <div id="catalogItems" class="catalog-grid"></div>
+  </div>
+</section>

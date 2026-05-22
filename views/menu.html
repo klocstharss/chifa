@@ -1,0 +1,48 @@
+<!-- Este es un componente de menú que se inyectará en cada página -->
+<nav class="main-menu">
+  <div class="menu-container">
+    <div class="menu-left">
+      <div class="menu-brand">
+        <span class="brand-icon" aria-hidden="true">🍜</span>
+        <h2>Chifa App</h2>
+      </div>
+      <div class="menu-nav">
+        <!-- Menú para Administradores (rol 1) -->
+      <div class="menu-section" id="menuAdmin" style="display: none;">
+        <h3>Panel Administrador</h3>
+        <ul>
+          <li><a href="#/productos">Productos</a></li>
+          <li><a href="#/categorias">Categorías</a></li>
+          <li><a href="#/usuarios">Usuarios</a></li>
+          <li><a href="#/ventas">Ventas</a></li>
+          <li><a href="#/pedidos">Gestión de Pedidos</a></li>
+          <li><a href="#/reportes">Reportes</a></li>
+        </ul>
+      </div>
+      
+      <!-- Menú para Vendedores (rol 2) -->
+      <div class="menu-section" id="menuVendedor" style="display: none;">
+        <h3>Panel Vendedor</h3>
+        <ul>
+          <li><a href="#/productos">Productos</a></li>
+          <li><a href="#/categorias">Categorías</a></li>
+          <li><a href="#/ventas">Ventas</a></li>
+          <li><a href="#/pedidos">Gestión de Pedidos</a></li>
+        </ul>
+      </div>
+      
+      <!-- Menú para Clientes (rol 3) -->
+      <div class="menu-section" id="menuCliente" style="display: none;">
+        <h3>Panel Cliente</h3>
+        <ul>
+          <li><a href="#/catalogo">Catálogo de Productos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="menu-user">
+      <span class="user-name" id="menuUserName"></span>
+      <button id="menuLogout" class="btn-logout">Cerrar sesión</button>
+    </div>
+  </div>
+</nav>
